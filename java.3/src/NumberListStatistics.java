@@ -62,7 +62,7 @@ public class NumberListStatistics {
                 smallest = number;
             }
         }
-
+//s
         double average = (double) sum / numbers.size();
 
         System.out.println("Numbers:");
